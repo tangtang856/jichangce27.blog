@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="按使用场景划分的机场节点选型矩阵图">
+  <rect width="640" height="360" fill="#f0fdfa"/>
+  <rect x="56" y="48" width="248" height="120" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="2"/>
+  <text x="80" y="92" fill="#0f766e" font-family="sans-serif" font-size="19" font-weight="700">轻量办公 / 查资料</text>
+  <text x="80" y="128" fill="#475569" font-family="sans-serif" font-size="15">低月费 · 稳定优先 · 50-100G</text>
+  <rect x="336" y="48" width="248" height="120" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="2"/>
+  <text x="360" y="92" fill="#0f766e" font-family="sans-serif" font-size="19" font-weight="700">4K 流媒体 / AI 工具</text>
+  <text x="360" y="128" fill="#475569" font-family="sans-serif" font-size="15">原生 IP · 晚高峰低丢包</text>
+  <rect x="56" y="192" width="528" height="120" rx="10" fill="#0f766e"/>
+  <text x="320" y="242" fill="#ffffff" font-family="sans-serif" font-size="22" font-weight="700" text-anchor="middle">2027机场推荐 · 按预算与场景匹配</text>
+  <text x="320" y="278" fill="#ccfbf1" font-family="sans-serif" font-size="15" text-anchor="middle">先明确流量需求与客户端设备，再核对专线比例与退款规则</text>
+</svg>

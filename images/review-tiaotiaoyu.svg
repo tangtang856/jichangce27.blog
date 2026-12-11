@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="跳跳鱼加速器 晚高峰地区延迟与不限流量规格示意图">
+  <rect width="640" height="360" fill="#faf8f5"/>
+  <rect x="24" y="24" width="592" height="312" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+  <rect x="24" y="24" width="592" height="58" fill="#18181b"/>
+  <text x="44" y="58" fill="#ffffff" font-family="serif" font-size="20" font-weight="700">#16 跳跳鱼加速器</text>
+  <text x="596" y="58" fill="#f3efe8" font-family="monospace" font-size="14" text-anchor="end">不限流量上限 · 本站注册永久6折</text>
+  <text x="44" y="114" fill="#3f3f46" font-family="sans-serif" font-size="14" font-weight="700">核心特色：每日签到领30分钟 · 单设备专用 · 晚高峰地区延迟参考</text>
+
+  <text x="44" y="154" fill="#18181b" font-family="sans-serif" font-size="14">香港 (HK)</text>
+  <rect x="150" y="138" width="64" height="22" fill="#c2410c"/>
+  <text x="224" y="154" fill="#3f3f46" font-family="monospace" font-size="13">~40ms</text>
+
+  <text x="44" y="194" fill="#18181b" font-family="sans-serif" font-size="14">日本 (JP)</text>
+  <rect x="150" y="178" width="84" height="22" fill="#c2410c" fill-opacity="0.85"/>
+  <text x="244" y="194" fill="#3f3f46" font-family="monospace" font-size="13">~53ms</text>
+
+  <text x="44" y="234" fill="#18181b" font-family="sans-serif" font-size="14">新加坡 (SG)</text>
+  <rect x="150" y="218" width="92" height="22" fill="#c2410c" fill-opacity="0.72"/>
+  <text x="252" y="234" fill="#3f3f46" font-family="monospace" font-size="13">~58ms</text>
+
+  <text x="44" y="274" fill="#18181b" font-family="sans-serif" font-size="14">美国 (US)</text>
+  <rect x="150" y="258" width="248" height="22" fill="#71717a"/>
+  <text x="408" y="274" fill="#3f3f46" font-family="monospace" font-size="13">~155ms</text>
+
+  <line x1="44" y1="302" x2="596" y2="302" stroke="#d6d0c4"/>
+  <text x="44" y="322" fill="#71717a" font-family="monospace" font-size="12">jichangce27.blog · 核验周期 2026-12</text>
+</svg>

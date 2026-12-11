@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="客户端订阅导入与分流规则配置流程图">
+  <rect width="640" height="360" fill="#f1f5f9"/>
+  <g transform="translate(56, 120)">
+    <rect width="150" height="110" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="75" y="52" fill="#0f172a" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle">1. 复制订阅</text>
+    <text x="75" y="80" fill="#64748b" font-family="sans-serif" font-size="13" text-anchor="middle">Clash / Mihomo</text>
+  </g>
+  <g transform="translate(245, 120)">
+    <rect width="150" height="110" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="75" y="52" fill="#0f172a" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle">2. 导入配置</text>
+    <text x="75" y="80" fill="#64748b" font-family="sans-serif" font-size="13" text-anchor="middle">检查规则与 DNS</text>
+  </g>
+  <g transform="translate(434, 120)">
+    <rect width="150" height="110" rx="10" fill="#1d4ed8"/>
+    <text x="75" y="52" fill="#ffffff" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle">3. 测速启用</text>
+    <text x="75" y="80" fill="#dbeafe" font-family="sans-serif" font-size="13" text-anchor="middle">验证分流与延迟</text>
+  </g>
+</svg>

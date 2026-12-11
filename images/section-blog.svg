@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="网络技术观察与知识库更新日历示意图">
+  <rect width="640" height="360" fill="#eef2ff"/>
+  <rect x="64" y="54" width="512" height="252" rx="12" fill="#ffffff" stroke="#c7d2fe" stroke-width="2"/>
+  <rect x="64" y="54" width="512" height="54" rx="12" fill="#3730a3"/>
+  <text x="96" y="88" fill="#ffffff" font-family="sans-serif" font-size="19" font-weight="700">专题博客与周期更新日志</text>
+  <text x="96" y="152" fill="#0f172a" font-family="sans-serif" font-size="17" font-weight="600">• 2027 跨境传输协议与线路趋势观察</text>
+  <text x="96" y="196" fill="#334155" font-family="sans-serif" font-size="17" font-weight="600">• 订阅转换与规则维护最佳实践</text>
+  <text x="96" y="240" fill="#475569" font-family="sans-serif" font-size="17" font-weight="600">• 知识库月度校验与失效链接清理记录</text>
+</svg>

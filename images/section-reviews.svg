@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="三网晚高峰延迟与吞吐量测试曲线示意图">
+  <rect width="640" height="360" fill="#fffbeb"/>
+  <rect x="56" y="48" width="528" height="264" rx="10" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+  <text x="88" y="88" fill="#92400e" font-family="sans-serif" font-size="19" font-weight="700">节点实测记录：延迟与带宽趋势</text>
+  <polyline points="88,250 180,225 272,235 364,175 456,160 548,145" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+  <polyline points="88,265 180,255 272,270 364,230 456,215 548,195" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="88" y="294" fill="#64748b" font-family="sans-serif" font-size="13">标注测试时间、本地运营商及目标地区，确保数据可追溯</text>
+</svg>

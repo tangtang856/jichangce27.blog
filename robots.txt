@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /search.html
+
+Sitemap: https://jichangce27.blog/sitemap.xml

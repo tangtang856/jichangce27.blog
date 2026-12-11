@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apple TV 作为家庭旁路由网关（Gateway）设置 - 使用教程 | 机场节点知识库</title>
+  <meta name="description" content="面向「Apple TV 作为家庭旁路由网关（Gateway）设置」的详细操作教程，包含前置准备、关键参数设置与常见报错排查。" />
+  <link rel="canonical" href="https://jichangce27.blog/guides/guide-064.html" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-top">
+        <div class="edition-note">使用教程 · 路由与电视端</div>
+        <a class="brand-title" href="../index.html"><strong>机场节点知识库</strong><span>jichangce27.blog</span></a>
+        <div class="masthead-tools">
+          <!-- CONTACT_BTN_START -->
+          <details class="contact-popover">
+            <summary class="contact-trigger">联络我们</summary>
+            <div class="contact-menu" role="region" aria-label="官方联络方式">
+              <p class="contact-menu-head">官方联络与商务合作</p>
+              <p class="contact-menu-sub">欢迎品牌收录核验、内容勘误及技术交流</p>
+              <div class="contact-actions">
+                <a class="contact-btn-item" href="mailto:xintangtang888@gmail.com">
+                  <strong>Gmail 邮件沟通</strong>
+                  <span>xintangtang888@gmail.com</span>
+                </a>
+                <a class="contact-btn-item" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer nofollow">
+                  <strong>Telegram 即时联络</strong>
+                  <span>@xintangtang</span>
+                </a>
+              </div>
+              <div class="contact-menu-foot">
+                <a href="../contact.html">查看完整联络说明 →</a>
+              </div>
+            </div>
+          </details>
+          <!-- CONTACT_BTN_END -->
+          
+          <form class="mini-search" action="../search.html" method="get" role="search"><input type="search" name="q" placeholder="站内检索..." /><button type="submit">搜索</button></form>
+          <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="ribbon-nav">栏目</button>
+        </div>
+      </div>
+      <nav class="ribbon-nav" id="ribbon-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../kb/index.html">知识库</a>
+        <a href="../recommend.html">机场推荐</a>
+        <a href="../ranking.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../guides/index.html" aria-current="page">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../about.html">关于</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <div class="wrap">
+      <nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">使用教程</a></li><li><span aria-current="page">Apple TV 作为家庭旁路由网关（Gateway）设置</span></li></ol></nav>
+      <div class="editorial-layout">
+        <aside class="left-index" aria-label="延伸导航">
+          <h2>相关推荐</h2>
+          <ul>
+            <li><a href="clash-mihomo-quickstart.html">Clash / Mihomo 快速上手</a></li>
+            <li><a href="dns-leak-and-latency-troubleshooting.html">DNS 与延迟排查指南</a></li>
+            <li><a href="../ranking.html">15 家品牌完整排行</a></li>
+            <li><a href="../recommend.html">2027机场推荐指南</a></li>
+          </ul>
+        </aside>
+        <article class="article-sheet prose">
+          <header class="sheet-header">
+            <span class="kicker">路由与电视端</span>
+            <h1>Apple TV 作为家庭旁路由网关（Gateway）设置</h1>
+            <div class="meta-line">作者：jichangce27 编辑组 · 更新：2026-12-11 · 核验周期：2026-12</div>
+          </header>
+          <div class="pull-box"><strong>核心摘要：</strong>面向「Apple TV 作为家庭旁路由网关（Gateway）设置」的详细操作教程，包含前置准备、关键参数设置与常见报错排查。</div>
+          
+    <h2>一、操作前准备</h2>
+    <ul>
+      <li>确保已获取有效的机场订阅链接（若尚未选定服务，可参考 <a href="../recommend.html">2027机场推荐选型指南</a> 或 <a href="../ranking.html">15 家品牌对比表</a>）。</li>
+      <li>确认本地设备系统时间已开启自动网络校时，避免 TLS 握手失败。</li>
+    </ul>
+    <h2>二、核心配置步骤</h2>
+    <ol>
+      <li><strong>导入订阅</strong>：在客户端「配置 / Profiles」界面粘贴订阅地址并完成下载更新。</li>
+      <li><strong>切换模式</strong>：将运行模式保持为「规则（Rule）」，确保国内网站直连、境外流量走代理。</li>
+      <li><strong>节点测速与启用</strong>：执行一次延迟测试后选择负载较低的地区节点，再开启系统代理或 TUN 模式。</li>
+    </ol>
+    <h2>三、常见报错与排查</h2>
+    <p>若配置完成后仍出现网页超时或特定应用无法联网，建议按 <a href="dns-leak-and-latency-troubleshooting.html">DNS 泄露检查与延迟排查指南</a> 逐项核对。</p>
+        
+        <!-- INTERNAL_NAV_START -->
+        <aside class="internal-links-box" aria-label="延伸阅读与站内导航">
+          <h3>延伸阅读与相关推荐</h3>
+          <ul>
+            <li><a href="guide-066.html">PlayStation 5 通过局域网 HTTP 代理加速下载</a></li>
+            <li><a href="guide-069.html">软路由 N100/J4125 部署 OpenWrt 性能与散热建议</a></li>
+            <li><a href="../reviews/index.html">机场测评：15 家主流品牌实测报告</a></li>
+            <li><a href="../ranking.html">2027 机场排行：15 家品牌价格与流量完整对比</a></li>
+            <li><a href="../recommend.html">2027机场推荐：按使用场景与预算选型</a></li>
+          </ul>
+        </aside>
+        <nav class="pager-nav" aria-label="上一篇与下一篇导航">
+          <a class="pager-link pager-prev" href="guide-063.html">
+            <span>← 上一篇</span>
+            Apple TV tvOS 安装 Shadowrocket / Stash 指南
+          </a>
+          <a class="pager-home" href="index.html">返回使用教程</a>
+          <a class="pager-link pager-next" href="guide-065.html">
+            <span>下一篇 →</span>
+            Android TV / Google TV 电视盒子安装客户端教程
+          </a>
+        </nav>
+        <!-- INTERNAL_NAV_END -->
+      </article>
+      </div>
+    </div>
+  </main>
+  <footer class="colophon"><div class="wrap colophon-inner"><span>© 2026 机场节点知识库 (jichangce27.blog)</span><div class="colophon-links"><a href="../index.html">首页</a><a href="index.html">返回使用教程</a><a href="../about.html">关于本站</a></div></div></footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

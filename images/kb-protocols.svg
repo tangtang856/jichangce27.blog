@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="2027 常见传输协议加密与承载特征图">
+  <rect width="640" height="360" fill="#faf8f5"/>
+  <rect x="24" y="24" width="592" height="312" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+  <text x="44" y="58" fill="#18181b" font-family="serif" font-size="20" font-weight="700">2027 主流传输协议栈对照</text>
+  <g transform="translate(44, 84)">
+    <rect width="265" height="96" fill="#fff7ed" stroke="#c2410c"/>
+    <text x="16" y="34" fill="#c2410c" font-family="monospace" font-size="15" font-weight="700">Shadowsocks-2022</text>
+    <text x="16" y="60" fill="#3f3f46" font-family="sans-serif" font-size="13">AEAD 低开销 · 专线主力协议</text>
+    <text x="16" y="80" fill="#71717a" font-family="monospace" font-size="12">TCP / UDP · 极佳兼容性</text>
+  </g>
+  <g transform="translate(331, 84)">
+    <rect width="265" height="96" fill="#f0fdf4" stroke="#166534"/>
+    <text x="16" y="34" fill="#166534" font-family="monospace" font-size="15" font-weight="700">Trojan</text>
+    <text x="16" y="60" fill="#3f3f46" font-family="sans-serif" font-size="13">标准 TLS 伪装 · 端口复用</text>
+    <text x="16" y="80" fill="#71717a" font-family="monospace" font-size="12">TLS over TCP · 稳定通用</text>
+  </g>
+  <g transform="translate(44, 200)">
+    <rect width="265" height="96" fill="#f3efe8" stroke="#18181b"/>
+    <text x="16" y="34" fill="#18181b" font-family="monospace" font-size="15" font-weight="700">VLESS + REALITY</text>
+    <text x="16" y="60" fill="#3f3f46" font-family="sans-serif" font-size="13">免域名 TLS 特征伪装</text>
+    <text x="16" y="80" fill="#71717a" font-family="monospace" font-size="12">Mihomo / sing-box 支持</text>
+  </g>
+  <g transform="translate(331, 200)">
+    <rect width="265" height="96" fill="#f3efe8" stroke="#18181b"/>
+    <text x="16" y="34" fill="#18181b" font-family="monospace" font-size="15" font-weight="700">Hysteria2</text>
+    <text x="16" y="60" fill="#3f3f46" font-family="sans-serif" font-size="13">基于 QUIC 的弱网加速</text>
+    <text x="16" y="80" fill="#71717a" font-family="monospace" font-size="12">UDP · 高丢包环境优势</text>
+  </g>
+</svg>

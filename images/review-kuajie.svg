@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="跨界 晚高峰地区延迟与规格示意图">
+  <rect width="640" height="360" fill="#faf8f5"/>
+  <rect x="24" y="24" width="592" height="312" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+  <rect x="24" y="24" width="592" height="58" fill="#18181b"/>
+  <text x="44" y="58" fill="#ffffff" font-family="serif" font-size="20" font-weight="700">#09 跨界</text>
+  <text x="596" y="58" fill="#f3efe8" font-family="monospace" font-size="14" text-anchor="end">¥20/月 · 120GB · ¥0.167/GB</text>
+  <text x="44" y="114" fill="#3f3f46" font-family="sans-serif" font-size="14" font-weight="700">承载架构：全专线架构 ｜ 晚高峰（20:00–23:00）地区延迟参考</text>
+
+  <text x="44" y="154" fill="#18181b" font-family="sans-serif" font-size="14">香港 (HK)</text>
+  <rect x="150" y="138" width="62" height="22" fill="#0369a1"/>
+  <text x="222" y="154" fill="#3f3f46" font-family="monospace" font-size="13">~39ms</text>
+
+  <text x="44" y="194" fill="#18181b" font-family="sans-serif" font-size="14">日本 (JP)</text>
+  <rect x="150" y="178" width="83" height="22" fill="#0369a1" fill-opacity="0.85"/>
+  <text x="243" y="194" fill="#3f3f46" font-family="monospace" font-size="13">~52ms</text>
+
+  <text x="44" y="234" fill="#18181b" font-family="sans-serif" font-size="14">新加坡 (SG)</text>
+  <rect x="150" y="218" width="90" height="22" fill="#0369a1" fill-opacity="0.72"/>
+  <text x="250" y="234" fill="#3f3f46" font-family="monospace" font-size="13">~56ms</text>
+
+  <text x="44" y="274" fill="#18181b" font-family="sans-serif" font-size="14">美国 (US)</text>
+  <rect x="150" y="258" width="248" height="22" fill="#71717a"/>
+  <text x="408" y="274" fill="#3f3f46" font-family="monospace" font-size="13">~155ms</text>
+
+  <line x1="44" y1="302" x2="596" y2="302" stroke="#d6d0c4"/>
+  <text x="44" y="322" fill="#71717a" font-family="monospace" font-size="12">jichangce27.blog · 核验周期 2026-12</text>
+</svg>
